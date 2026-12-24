@@ -57,4 +57,4 @@ Output demo:
 
 [![asciicast](https://asciinema.org/a/279110.svg)](https://asciinema.org/a/279110)Учебный 
 
-Учебный эксперимент с ветками GitHub
+Учебный эксперимент с ветками GitHub!
