@@ -55,7 +55,6 @@ $ ./dumb_log_parser.py candumo-<date>-<time>.log
 
 Output demo:
 
-[![asciicast](https://asciinema.org/a/279110.svg)](https://asciinema.org/a/279110)
+[![asciicast](https://asciinema.org/a/279110.svg)](https://asciinema.org/a/279110)Учебный 
 
-
-
+Учебный эксперимент с ветками GitHub
